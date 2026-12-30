@@ -1,0 +1,14 @@
+{
+ "mcpServers": {
+  "papers": {
+   "command": "@HOME@/apps/zocrates/.venv/bin/python",
+   "args": [
+    "@HOME@/tools/server.py"
+   ],
+   "env": {
+    "ZOTERO_DATA_DIR": "@HOME@/Zotero",
+    "ZOCRATES_BACKEND_URL": "http://127.0.0.1:@BACKEND_PORT@"
+   }
+  }
+ }
+}

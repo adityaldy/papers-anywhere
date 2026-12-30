@@ -1,0 +1,6 @@
+[Unit]
+Description=Every 10 minutes: describe new figures (user @USER@)
+[Timer]
+OnCalendar=*:0/10
+[Install]
+WantedBy=timers.target

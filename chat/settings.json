@@ -1,0 +1,46 @@
+{
+ "permissions": {
+  "allow": [
+   "mcp__papers",
+   "Read(~/Zotero/zocrates-data/corpus/**)",
+   "Read(~/Zotero/storage/**)",
+   "Bash(python3 -I @HOME@/run/new-chat.py *)"
+  ],
+  "deny": [
+   "Read(~/.config/rclone/**)",
+   "Read(~/tools/zotero_key.json)",
+   "Read(~/run/webdav-pass)",
+   "Read(~/Zotero/zocrates-data/backend.auth)",
+   "Edit(~/tools/**)",
+   "Edit(~/run/**)",
+   "Edit(~/Zotero/**)",
+   "Edit(~/apps/**)",
+   "Read(~/run/openalex.env)",
+   "Read(~/run/gemini.env)"
+  ]
+ },
+ "hooks": {
+  "Stop": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 -I @HOME@/tools/require_evidence.py",
+      "timeout": 20
+     }
+    ]
+   }
+  ],
+  "SessionStart": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 -I @HOME@/tools/remember_main.py",
+      "timeout": 10
+     }
+    ]
+   }
+  ]
+ }
+}

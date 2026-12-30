@@ -1,0 +1,17 @@
+[Unit]
+Description=Zocrates search and conversion (user @USER@)
+After=paper-zotero-@USER@.service
+[Service]
+User=@USER@
+Environment=TMPDIR=@HOME@/tmp
+ExecStart=@HOME@/run/zocrates.sh
+Restart=always
+RestartSec=20
+MemoryHigh=3500M
+MemoryMax=4200M
+MemorySwapMax=1G
+OOMPolicy=continue
+CPUWeight=20
+NoNewPrivileges=yes
+[Install]
+WantedBy=multi-user.target

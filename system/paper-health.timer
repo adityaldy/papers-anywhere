@@ -1,0 +1,8 @@
+[Unit]
+Description=Paper library health check every 10 minutes
+[Timer]
+OnActiveSec=30min
+OnBootSec=10min
+OnUnitInactiveSec=10min
+[Install]
+WantedBy=timers.target

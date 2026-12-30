@@ -1,0 +1,15 @@
+[Unit]
+Description=Describe figures with a free Gemini key (user @USER@); does nothing until run/gemini-key.sh was used
+After=paper-search-@USER@.service
+ConditionPathExists=@HOME@/run/gemini.env
+[Service]
+Type=oneshot
+User=@USER@
+WorkingDirectory=@HOME@/tools
+Environment=ZOTERO_DATA_DIR=@HOME@/Zotero LITELLM_LOG=ERROR
+ExecStart=@HOME@/apps/zocrates/.venv/bin/python -B @HOME@/tools/describe_figures.py
+TimeoutStartSec=infinity
+MemoryMax=1G
+CPUWeight=20
+Nice=10
+NoNewPrivileges=yes

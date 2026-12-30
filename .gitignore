@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+*.env
+zotero_key.json
+rclone.conf
+*webdav-pass*
+.DS_Store

@@ -1,0 +1,10 @@
+[Unit]
+Description=Nightly backup of the paper library of %i to their own Google Drive
+[Service]
+Type=oneshot
+User=%i
+ExecStart=/home/%i/apps/zocrates/.venv/bin/python -B /home/%i/tools/backup.py
+TimeoutStartSec=6h
+MemoryMax=1500M
+CPUWeight=15
+NoNewPrivileges=yes

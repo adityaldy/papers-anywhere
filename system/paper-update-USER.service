@@ -1,0 +1,13 @@
+[Unit]
+Description=Convert new papers and update Google Drive (user @USER@)
+After=paper-zotero-@USER@.service paper-search-@USER@.service
+[Service]
+Type=oneshot
+User=@USER@
+Environment=TMPDIR=@HOME@/tmp
+WorkingDirectory=@HOME@/tools
+ExecStart=/usr/bin/python3 @HOME@/tools/update_all.py
+TimeoutStartSec=infinity
+MemoryMax=1G
+CPUWeight=20
+NoNewPrivileges=yes

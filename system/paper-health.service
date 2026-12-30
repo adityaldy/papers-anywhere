@@ -1,0 +1,8 @@
+[Unit]
+Description=Test that every paper library works, repair or report
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I /usr/local/lib/paper-library/health.py
+TimeoutStartSec=540
+MemoryMax=300M
+CPUWeight=20

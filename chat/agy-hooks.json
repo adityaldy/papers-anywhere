@@ -1,0 +1,25 @@
+{
+ "citation-check": {
+  "Stop": [
+   {
+    "type": "command",
+    "command": "python3 -I @HOME@/tools/agy_require_evidence.py",
+    "timeout": 20
+   }
+  ]
+ },
+ "key-guard": {
+  "PreToolUse": [
+   {
+    "matcher": "run_command|read_file|write_file|edit_file|manage_task",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 -I @HOME@/tools/agy_guard.py",
+      "timeout": 10
+     }
+    ]
+   }
+  ]
+ }
+}

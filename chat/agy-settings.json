@@ -1,0 +1,31 @@
+{
+ "permissions": {
+  "allow": [
+   "mcp(papers/*)",
+   "read_file(@HOME@/papers/)",
+   "read_file(@HOME@/Zotero/zocrates-data/corpus)",
+   "read_file(@HOME@/Zotero/storage)"
+  ],
+  "deny": [
+   "command(sudo)",
+   "read_file(@HOME@/.config/rclone)",
+   "read_file(@HOME@/tools/zotero_key.json)",
+   "read_file(@HOME@/run)",
+   "read_file(@HOME@/.claude)",
+   "read_file(@HOME@/.claude.json)",
+   "read_file(@HOME@/Zotero/zocrates-data/backend.auth)",
+   "write_file(@HOME@/tools)",
+   "write_file(@HOME@/run)",
+   "write_file(@HOME@/Zotero)",
+   "write_file(@HOME@/apps)",
+   "write_file(@HOME@/.claude)",
+   "write_file(@HOME@/papers/.claude)",
+   "write_file(@HOME@/papers/CLAUDE.md)",
+   "write_file(@HOME@/papers/library)"
+  ]
+ },
+ "toolPermission": "always-proceed",
+ "artifactReviewPolicy": "always-proceed",
+ "allowNonWorkspaceAccess": true,
+ "agentMode": "accept-edits"
+}

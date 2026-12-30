@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep each paper library's local ports private to its own user
+After=network-pre.target
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/nft -f /etc/paper-library/guard.nft
+ExecStop=/usr/sbin/nft delete table inet paper_library
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=Check for new papers every 5 minutes (user @USER@)
+[Timer]
+OnActiveSec=3min
+OnBootSec=3min
+OnUnitInactiveSec=5min
+[Install]
+WantedBy=timers.target
