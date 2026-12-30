@@ -1,6 +1,10 @@
 # Papers Anywhere
 
-Chat with your own Zotero library from your phone, tablet or laptop, using Claude. Everything heavy runs on a small Linux server, so your laptop doesn't slow down.
+**Connect Claude directly to your Zotero library.** Ask questions about your papers and get answers with word-for-word quotes, powered by the search and PDF reading of [Zocrates](https://github.com/alexplaka/Zocrates). It can also keep your PDFs in your own Google Drive, so you aren't held back by Zotero's free 300 MB of storage.
+
+- **Chat on the go.** It runs on an always-on Ubuntu server, so you can use it from your phone, tablet or laptop, even when your own computer is off.
+- **Tested with Claude Code and Google Antigravity.** The installer sets up Claude Code. Antigravity needs [a few manual steps](docs/setup.md#6-optional-extras).
+- **No server?** [Your own computer may work too](#can-i-run-it-on-my-own-computer), with some limits.
 
 > **Unofficial and experimental.** This is a personal project shared as is. It is not affiliated with or endorsed by Zotero, Zocrates, Anthropic, Google or any other project named here. Back up your Zotero folder before you try it.
 
@@ -42,6 +46,17 @@ Zotero stays the original. Everything else is a copy made from it.
 | **Google** | An account with some Drive space, and a free Google Cloud project for the sign-in |
 
 The software costs nothing. Your server, Claude plan and any extra storage may.
+
+### Can I run it on my own computer?
+
+Yes, if it runs Ubuntu 24.04 and has 8 GB of memory or more. The chat then works only while that computer is on, awake and online, and converting papers will keep it busy.
+
+| Your computer | Can it work? |
+|---|---|
+| **Ubuntu 24.04** | Yes, with the same installer. Not tested on a laptop yet. |
+| **Mac or Windows** | Not directly. An Ubuntu 24.04 virtual machine should work, but it is untested. |
+
+If you only want to chat at your desk, [Zocrates](https://github.com/alexplaka/Zocrates) on its own is simpler: it is a Zotero add-on that runs on your computer.
 
 ## Install
 
